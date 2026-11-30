@@ -20,7 +20,7 @@ Error: "DEV1-XXL" is an invalid Instance commercial type. (scaleway_instance_ser
   on main.tf line 3:
    3:   type  = "DEV1-XXL" // invalid type!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_instance_server_invalid_type.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_instance_server_invalid_type.md
 ```
 
 ## Why

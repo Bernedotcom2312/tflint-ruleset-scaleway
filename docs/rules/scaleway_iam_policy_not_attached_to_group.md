@@ -34,7 +34,7 @@ Warning: The policy is attached directly to a user. Attach it to an IAM group (g
   on main.tf line 2:
    2:   user_id = scaleway_iam_user.alice.id
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_iam_policy_not_attached_to_group.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_iam_policy_not_attached_to_group.md
 ```
 
 ## Why

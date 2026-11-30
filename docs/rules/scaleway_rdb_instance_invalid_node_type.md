@@ -21,7 +21,7 @@ Error: "db-dev-xxs" is an invalid Managed Database node type. (scaleway_rdb_inst
   on main.tf line 4:
    4:   node_type = "db-dev-xxs" // invalid node type!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_rdb_instance_invalid_node_type.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_rdb_instance_invalid_node_type.md
 ```
 
 ## Why

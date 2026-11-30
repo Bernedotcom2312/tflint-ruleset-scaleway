@@ -32,7 +32,7 @@ Warning: Automated backups are disabled for this Database Instance. (scaleway_rd
   on main.tf line 5:
    5:   disable_backup = true
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_rdb_instance_backup_disabled.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_rdb_instance_backup_disabled.md
 ```
 
 ## Why

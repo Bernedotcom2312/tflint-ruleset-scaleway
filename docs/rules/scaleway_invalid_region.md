@@ -20,7 +20,7 @@ Warning: "fr-par-1" is an invalid Scaleway region. (scaleway_invalid_region)
   on main.tf line 3:
    3:   region = "fr-par-1" // this is a zone, not a region!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_invalid_region.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_invalid_region.md
 ```
 
 ## Why

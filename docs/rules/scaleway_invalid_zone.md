@@ -24,7 +24,7 @@ Warning: "fr-par-4" is an invalid Scaleway zone. (scaleway_invalid_zone)
   on main.tf line 7:
    7:   zone = "fr-par-4" // unknown zone!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_invalid_zone.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_invalid_zone.md
 ```
 
 ## Why

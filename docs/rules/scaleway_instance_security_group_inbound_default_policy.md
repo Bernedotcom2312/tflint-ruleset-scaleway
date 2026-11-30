@@ -34,7 +34,7 @@ Warning: inbound_default_policy is not set and defaults to "accept". Set it to "
   on main.tf line 1:
    1: resource "scaleway_instance_security_group" "web" {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_instance_security_group_inbound_default_policy.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_instance_security_group_inbound_default_policy.md
 ```
 
 ## Why

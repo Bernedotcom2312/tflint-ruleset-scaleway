@@ -31,7 +31,7 @@ Warning: The Database Instance has no private_network block, so it gets a public
   on main.tf line 1:
    1: resource "scaleway_rdb_instance" "main" {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_rdb_instance_public_endpoint.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_rdb_instance_public_endpoint.md
 ```
 
 ## Why

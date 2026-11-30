@@ -22,7 +22,7 @@ Error: "t2.micro" is an invalid Kubernetes pool node type. (scaleway_k8s_pool_in
   on main.tf line 5:
    5:   node_type  = "t2.micro" // invalid node type!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_k8s_pool_invalid_node_type.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_k8s_pool_invalid_node_type.md
 ```
 
 ## Why

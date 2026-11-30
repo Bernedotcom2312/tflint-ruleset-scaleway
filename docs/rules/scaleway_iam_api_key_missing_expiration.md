@@ -29,7 +29,7 @@ Warning: The API key never expires. Set expires_at and rotate the key before tha
   on main.tf line 1:
    1: resource "scaleway_iam_api_key" "ci" {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_iam_api_key_missing_expiration.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_iam_api_key_missing_expiration.md
 ```
 
 ## Why

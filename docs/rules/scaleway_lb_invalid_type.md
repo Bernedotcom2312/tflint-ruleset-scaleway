@@ -20,7 +20,7 @@ Error: "LB-XXL" is an invalid Load Balancer commercial type. (scaleway_lb_invali
   on main.tf line 3:
    3:   type = "LB-XXL" // invalid type!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_lb_invalid_type.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_lb_invalid_type.md
 ```
 
 ## Why

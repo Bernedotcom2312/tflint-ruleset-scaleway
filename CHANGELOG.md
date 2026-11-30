@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-11-30
+
+### Fixed
+
+- The plugin reports its actual version: the v0.2.0 binaries reported `0.1.0`.
+
+## [0.2.0] - 2026-11-26
+
+Same rules as 0.1.0, released with incorrect version metadata. Use 0.2.1 instead.
+
 ## [0.1.0] - 2026-11-26
 
 ### Added
@@ -34,5 +44,7 @@ All notable changes to this project are documented in this file. The format is b
 - Coverage of the Landing Zone Framework in `docs/landing-zone.md`.
 - `tools/catalog` to refresh the Scaleway catalog from the API.
 
-[Unreleased]: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/releases/tag/v0.1.0

@@ -20,7 +20,7 @@ Declare the plugin in `.tflint.hcl` and run `tflint --init`:
 ```hcl
 plugin "scaleway" {
   enabled = true
-  version = "0.1.0"
+  version = "0.2.1"
   source  = "github.com/Bernedotcom2312/tflint-ruleset-scaleway"
 }
 ```

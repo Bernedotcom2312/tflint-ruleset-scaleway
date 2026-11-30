@@ -36,7 +36,7 @@ Notice: The resource is missing the following tags: "cost-center". (scaleway_res
   on main.tf line 3:
    3:   tags = ["env=prod", "owner=payments"]
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_resource_missing_tags.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_resource_missing_tags.md
 ```
 
 ## Why

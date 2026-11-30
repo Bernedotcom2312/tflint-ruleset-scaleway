@@ -9,7 +9,7 @@ TFLint only reads Terraform configurations: guidelines about Organization settin
 ```hcl
 plugin "scaleway" {
   enabled = true
-  version = "0.1.0"
+  version = "0.2.1"
   source  = "github.com/Bernedotcom2312/tflint-ruleset-scaleway"
 }
 

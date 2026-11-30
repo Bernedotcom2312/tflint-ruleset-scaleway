@@ -29,7 +29,7 @@ Warning: Versioning is not enabled on this bucket. Add a versioning block with e
   on main.tf line 1:
    1: resource "scaleway_object_bucket" "backups" {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_object_bucket_versioning_disabled.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_object_bucket_versioning_disabled.md
 ```
 
 ## Why

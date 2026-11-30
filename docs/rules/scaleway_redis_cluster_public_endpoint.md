@@ -33,7 +33,7 @@ Warning: The Redis cluster has no private_network block, so it is exposed on a p
   on main.tf line 1:
    1: resource "scaleway_redis_cluster" "main" {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_redis_cluster_public_endpoint.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_redis_cluster_public_endpoint.md
 ```
 
 ## Why

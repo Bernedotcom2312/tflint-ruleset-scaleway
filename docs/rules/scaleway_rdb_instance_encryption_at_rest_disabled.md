@@ -31,7 +31,7 @@ Warning: Encryption at rest is not enabled for this Database Instance. Set encry
   on main.tf line 1:
    1: resource "scaleway_rdb_instance" "main" {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_rdb_instance_encryption_at_rest_disabled.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_rdb_instance_encryption_at_rest_disabled.md
 ```
 
 ## Why

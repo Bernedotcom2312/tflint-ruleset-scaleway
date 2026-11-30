@@ -4,7 +4,7 @@ package project
 import "fmt"
 
 // Version is the ruleset version.
-const Version string = "0.1.0"
+const Version string = "0.2.1"
 
 // ReferenceLink returns the documentation link of a rule.
 func ReferenceLink(name string) string {

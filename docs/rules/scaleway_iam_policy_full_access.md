@@ -34,7 +34,7 @@ Warning: AllProductsFullAccess grants every permission on every product. Use pro
   on main.tf line 6:
    6:     permission_set_names = ["AllProductsFullAccess"]
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_iam_policy_full_access.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_iam_policy_full_access.md
 ```
 
 ## Why

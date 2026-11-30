@@ -30,7 +30,7 @@ Warning: ssl_compatibility_level_old accepts TLS versions older than 1.2. Use ss
   on main.tf line 3:
    3:   ssl_compatibility_level = "ssl_compatibility_level_old"
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_lb_insecure_ssl_compatibility_level.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_lb_insecure_ssl_compatibility_level.md
 ```
 
 ## Why

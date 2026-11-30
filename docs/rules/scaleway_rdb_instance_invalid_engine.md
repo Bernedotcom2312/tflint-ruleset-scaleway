@@ -21,7 +21,7 @@ Error: "postgres-16" is an invalid Managed Database engine. It must look like "P
   on main.tf line 4:
    4:   engine    = "postgres-16" // invalid engine!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_rdb_instance_invalid_engine.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_rdb_instance_invalid_engine.md
 ```
 
 ## Why

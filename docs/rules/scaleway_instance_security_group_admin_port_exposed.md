@@ -37,7 +37,7 @@ Warning: Inbound rule accepts administration port 22 from 0.0.0.0/0. Reach Insta
   on main.tf line 4:
    4:   inbound_rule {
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_instance_security_group_admin_port_exposed.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_instance_security_group_admin_port_exposed.md
 ```
 
 ## Why

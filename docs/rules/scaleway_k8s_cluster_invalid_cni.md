@@ -22,7 +22,7 @@ Error: "flannel" is an invalid Kubernetes CNI plugin. (scaleway_k8s_cluster_inva
   on main.tf line 5:
    5:   cni                         = "flannel" // invalid CNI!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_k8s_cluster_invalid_cni.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_k8s_cluster_invalid_cni.md
 ```
 
 ## Why

@@ -21,7 +21,7 @@ Error: "RED1-XXL" is an invalid Managed Redis node type. (scaleway_redis_cluster
   on main.tf line 4:
    4:   node_type = "RED1-XXL" // invalid node type!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_redis_cluster_invalid_node_type.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_redis_cluster_invalid_node_type.md
 ```
 
 ## Why

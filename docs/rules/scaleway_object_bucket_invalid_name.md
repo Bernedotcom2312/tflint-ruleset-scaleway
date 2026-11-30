@@ -19,7 +19,7 @@ Error: "My_Bucket" is an invalid bucket name: it can only contain lowercase lett
   on main.tf line 2:
    2:   name = "My_Bucket" // invalid name!
 
-Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.1.0/docs/rules/scaleway_object_bucket_invalid_name.md
+Reference: https://github.com/Bernedotcom2312/tflint-ruleset-scaleway/blob/v0.2.1/docs/rules/scaleway_object_bucket_invalid_name.md
 ```
 
 ## Why
